@@ -5,15 +5,15 @@
 
 const AppState = {
   // Nilai default
-  defaultName: "Naizka",
-  recipientName: "Naizka",
+  defaultName: "Her",
+  recipientName: "Her",
   soundEnabled: true,
 
-  // Inisialisasi data: nama otomatis Naizka & SFX auto nyala
+  // Inisialisasi data: nama otomatis Her & SFX auto nyala
   init() {
-    this.recipientName = "Naizka";
+    this.recipientName = "Her";
     this.soundEnabled = true;
-    localStorage.setItem('date_invite_recipient', "Naizka");
+    localStorage.setItem('date_invite_recipient', "Her");
     localStorage.setItem('date_invite_sound', 'true');
 
     this.syncDisplays();
